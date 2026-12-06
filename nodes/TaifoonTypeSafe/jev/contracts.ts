@@ -17,7 +17,7 @@ export const CONTRACTS = Object.freeze({
     judgeAdapter: R.devnetJudgeAdapter.address,
     assuranceHook: R.devnetAssuranceHook.address.toLowerCase(),
   },
-  /** Base (8453): both logs are live. Only the KMS recorder 0xe9F0E71e7Fc66864126C0aE5588a7858b25dE51D is `trusted` on the answer log. */
+  /** Base (8453): both logs are live. Only the Taifoon recorder account is `trusted` on the answer log. */
   base: {
     chainId: 8453,
     rpc: 'https://mainnet.base.org',
